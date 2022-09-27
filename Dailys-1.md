@@ -1,0 +1,1 @@
+En el dia de la Fecha nos reunimos de manera asincronica, para platear las pautas y la realizacion de las Historia de Usucario de Nuestro proyecto integrador, como asi tambien completar la documentacion IEEE-830 pertinente al mismo, quedando asi definidos los roles de cada unpo de los integrates del quipo de trabajo.
